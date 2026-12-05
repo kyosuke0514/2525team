@@ -357,12 +357,6 @@ public class MiniMapGenerator : MonoBehaviour
         //==================================================
         Player.DIRECTION displayDirection = mapGenerator.player.direction;
 
-        if (mapGenerator.player.isBackMove)
-        {
-            displayDirection =
-                (Player.DIRECTION)(((int)displayDirection + 2) % 4);
-        }
-
         switch (displayDirection)
         {
             case Player.DIRECTION.TOP:
