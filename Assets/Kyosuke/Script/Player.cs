@@ -125,6 +125,7 @@ public class Player : MonoBehaviour
         // âEÇå¸Ç≠
         if (Input.GetKeyDown(KeyCode.D))
         {
+            isBackMove = false;
             direction++;
             _setDirection();
             mapGenerator.UpdateMinimap();
@@ -133,14 +134,16 @@ public class Player : MonoBehaviour
         // å„ëﬁ
         if (Input.GetKeyDown(KeyCode.S))
         {
-            isBackMove = true;
-            _move(-1);
+            direction += 2;
+            _setDirection();
+            _move(1);
             mapGenerator.UpdateMinimap();
         }
 
         // ç∂Çå¸Ç≠
         if (Input.GetKeyDown(KeyCode.A))
         {
+            isBackMove = false;
             direction--;
             _setDirection();
             mapGenerator.UpdateMinimap();
